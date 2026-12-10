@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PipelineBuildEvent xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:xsd="http://www.w3.org/2001/XMLSchema">
+  <SourceFile>/Users/codyjensen/Documents/Documents - Cody’s MacBook Pro/college/2026 Fall/CSE 199R/1/Content/2D/Hero2.png</SourceFile>
+  <SourceTime>2026-10-12T14:54:50.9202804-06:00</SourceTime>
+  <DestFile>/Users/codyjensen/Documents/Documents - Cody’s MacBook Pro/college/2026 Fall/CSE 199R/1/Content/bin/DesktopVK/Content/2D/Hero2.xnb</DestFile>
+  <DestTime>2026-10-14T11:49:15.4377393-06:00</DestTime>
+  <Importer>TextureImporter</Importer>
+  <ImporterTime>2026-10-08T05:48:48-06:00</ImporterTime>
+  <Processor>TextureProcessor</Processor>
+  <ProcessorTime>2026-10-08T05:48:48-06:00</ProcessorTime>
+  <Dependencies />
+  <BuildAsset />
+  <BuildOutput />
+</PipelineBuildEvent>

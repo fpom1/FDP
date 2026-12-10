@@ -1,0 +1,34 @@
+
+#----------------------------- Global Properties ----------------------------#
+
+/outputDir:bin/$(Platform)
+/intermediateDir:obj/$(Platform)
+/platform:DesktopVK
+/config:
+/profile:Reach
+/compress:False
+
+#-------------------------------- References --------------------------------#
+
+
+#---------------------------------- Content ---------------------------------#
+
+#begin 2D/Hero.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:2D/Hero.png
+
+#begin 2D/Hero2.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:2D/Hero2.png
+
+#begin 2D/NPC.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:2D/NPC.png
+
+#begin 2D/NPC2.png
+/importer:TextureImporter
+/processor:TextureProcessor
+/build:2D/NPC2.png
